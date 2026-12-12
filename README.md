@@ -1,4 +1,4 @@
-<a href="https://angusbuilds.com"><img src="hero.svg" width="100%" alt="Angus floating over a flower meadow, held up by a butterfly. 15, dropout, chess, creative design." /></a>
+<a href="https://angusbuilds.com"><img src="meadow.svg" width="100%" alt="Angus floating over a flower meadow, held up by a butterfly. 15, dropout, chess, creative design." /></a>
 
 <p align="center">
   <samp>
